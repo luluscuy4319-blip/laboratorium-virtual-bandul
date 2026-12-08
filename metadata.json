@@ -1,0 +1,8 @@
+{
+  "name": "Laboratorium Virtual: Getaran Harmonis Sederhana pada Bandul",
+  "description": "Website pembelajaran fisika SMA interaktif untuk memahami getaran harmonis sederhana pada bandul melalui materi, simulasi, grafik real-time, tabel eksperimen, dan kuis diagnostik tiga tingkat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
